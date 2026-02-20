@@ -1,0 +1,39 @@
+{
+  "agent_name": "Action Recommendation Agent",
+  "agent_id": "69983e082ffbb3c050784cf5",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "summary": "string",
+    "total_actions": "number",
+    "overdue_count": "number",
+    "priority_matrix": [
+      {
+        "action_id": "string",
+        "title": "string",
+        "priority_level": "string",
+        "days_until_due": "number",
+        "risk_level": "string"
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action_id": "string",
+        "approach": "string",
+        "estimated_effort": "string",
+        "resources_needed": "string"
+      }
+    ],
+    "quick_wins": ["string"],
+    "long_term_improvements": ["string"],
+    "escalation_alerts": ["string"],
+    "resource_recommendations": [
+      {
+        "area": "string",
+        "recommendation": "string",
+        "urgency": "string"
+      }
+    ]
+  }
+}

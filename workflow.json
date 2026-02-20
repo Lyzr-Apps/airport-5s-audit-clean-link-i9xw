@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "audit_insights_agent",
+      "type": "Agent",
+      "label": "Audit Insights Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69983e08f73dddeaafe7dd54"
+    },
+    {
+      "id": "action_recommendation_agent",
+      "type": "Agent",
+      "label": "Action Recommendation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69983e082ffbb3c050784cf5"
+    },
+    {
+      "id": "analytics_narrative_agent",
+      "type": "Agent",
+      "label": "Analytics Narrative Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69983e09901471fdd3946a25"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "audit_insights_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "action_recommendation_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "analytics_narrative_agent"
+    }
+  ]
+}

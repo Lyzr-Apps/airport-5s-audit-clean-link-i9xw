@@ -1,0 +1,29 @@
+{
+  "agent_name": "Audit Insights Agent",
+  "agent_id": "69983e08f73dddeaafe7dd54",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "executive_summary": "string",
+    "overall_score": "number",
+    "category_scores": [
+      {
+        "category": "string",
+        "score": "number",
+        "max_score": "number",
+        "percentage": "number"
+      }
+    ],
+    "critical_findings": ["string"],
+    "recurring_issues": ["string"],
+    "priority_recommendations": [
+      {
+        "priority": "number",
+        "recommendation": "string",
+        "impact": "string"
+      }
+    ],
+    "improvement_areas": ["string"]
+  }
+}

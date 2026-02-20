@@ -1,0 +1,84 @@
+{
+  "agent_name": "Action Recommendation Agent",
+  "agent_id": "69983e082ffbb3c050784cf5",
+  "description": "Analyzes open corrective actions with their audit context and history, suggests remediation approaches, priority ordering, and resource allocation recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "total_actions": "number",
+    "overdue_count": "number",
+    "priority_matrix": [
+      {
+        "action_id": "string",
+        "title": "string",
+        "priority_level": "string",
+        "days_until_due": "number",
+        "risk_level": "string"
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action_id": "string",
+        "approach": "string",
+        "estimated_effort": "string",
+        "resources_needed": "string"
+      }
+    ],
+    "quick_wins": [
+      "string"
+    ],
+    "long_term_improvements": [
+      "string"
+    ],
+    "escalation_alerts": [
+      "string"
+    ],
+    "resource_recommendations": [
+      {
+        "area": "string",
+        "recommendation": "string",
+        "urgency": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "summary": "sample string",
+    "total_actions": 0,
+    "overdue_count": 0,
+    "priority_matrix": [
+      {
+        "action_id": "sample string",
+        "title": "sample string",
+        "priority_level": "sample string",
+        "days_until_due": 0,
+        "risk_level": "sample string"
+      }
+    ],
+    "remediation_suggestions": [
+      {
+        "action_id": "sample string",
+        "approach": "sample string",
+        "estimated_effort": "sample string",
+        "resources_needed": "sample string"
+      }
+    ],
+    "quick_wins": [
+      "sample string"
+    ],
+    "long_term_improvements": [
+      "sample string"
+    ],
+    "escalation_alerts": [
+      "sample string"
+    ],
+    "resource_recommendations": [
+      {
+        "area": "sample string",
+        "recommendation": "sample string",
+        "urgency": "sample string"
+      }
+    ]
+  }
+}

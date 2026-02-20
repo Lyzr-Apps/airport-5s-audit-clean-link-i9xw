@@ -1,0 +1,64 @@
+{
+  "agent_name": "Audit Insights Agent",
+  "agent_id": "69983e08f73dddeaafe7dd54",
+  "description": "Analyzes submitted audit responses, generates narrative summary highlighting key findings, recurring non-compliances, category-level observations, and priority areas for improvement",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "overall_score": "number",
+    "category_scores": [
+      {
+        "category": "string",
+        "score": "number",
+        "max_score": "number",
+        "percentage": "number"
+      }
+    ],
+    "critical_findings": [
+      "string"
+    ],
+    "recurring_issues": [
+      "string"
+    ],
+    "priority_recommendations": [
+      {
+        "priority": "number",
+        "recommendation": "string",
+        "impact": "string"
+      }
+    ],
+    "improvement_areas": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "overall_score": 0,
+    "category_scores": [
+      {
+        "category": "sample string",
+        "score": 0,
+        "max_score": 0,
+        "percentage": 0
+      }
+    ],
+    "critical_findings": [
+      "sample string"
+    ],
+    "recurring_issues": [
+      "sample string"
+    ],
+    "priority_recommendations": [
+      {
+        "priority": 0,
+        "recommendation": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "improvement_areas": [
+      "sample string"
+    ]
+  }
+}

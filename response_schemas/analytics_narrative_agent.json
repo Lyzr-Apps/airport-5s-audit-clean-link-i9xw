@@ -1,0 +1,48 @@
+{
+  "agent_name": "Analytics Narrative Agent",
+  "agent_id": "69983e09901471fdd3946a25",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "executive_narrative": "string",
+    "period_summary": {
+      "current_avg_score": "number",
+      "previous_avg_score": "number",
+      "change_percentage": "number",
+      "trend_direction": "string"
+    },
+    "facility_rankings": [
+      {
+        "facility_name": "string",
+        "score": "number",
+        "rank": "number",
+        "trend": "string"
+      }
+    ],
+    "category_analysis": [
+      {
+        "category": "string",
+        "avg_score": "number",
+        "strongest_facility": "string",
+        "weakest_facility": "string"
+      }
+    ],
+    "overdue_analysis": {
+      "total_overdue": "number",
+      "overdue_percentage": "number",
+      "most_affected_facility": "string",
+      "risk_assessment": "string"
+    },
+    "key_insights": ["string"],
+    "strategic_recommendations": [
+      {
+        "recommendation": "string",
+        "target_audience": "string",
+        "timeline": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "action_items": ["string"]
+  }
+}

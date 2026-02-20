@@ -1,0 +1,98 @@
+{
+  "agent_name": "Analytics Narrative Agent",
+  "agent_id": "69983e09901471fdd3946a25",
+  "description": "Interprets dashboard data including score trends, facility rankings, category breakdowns, and overdue percentages to produce written executive summaries with actionable insights",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_narrative": "string",
+    "period_summary": {
+      "current_avg_score": "number",
+      "previous_avg_score": "number",
+      "change_percentage": "number",
+      "trend_direction": "string"
+    },
+    "facility_rankings": [
+      {
+        "facility_name": "string",
+        "score": "number",
+        "rank": "number",
+        "trend": "string"
+      }
+    ],
+    "category_analysis": [
+      {
+        "category": "string",
+        "avg_score": "number",
+        "strongest_facility": "string",
+        "weakest_facility": "string"
+      }
+    ],
+    "overdue_analysis": {
+      "total_overdue": "number",
+      "overdue_percentage": "number",
+      "most_affected_facility": "string",
+      "risk_assessment": "string"
+    },
+    "key_insights": [
+      "string"
+    ],
+    "strategic_recommendations": [
+      {
+        "recommendation": "string",
+        "target_audience": "string",
+        "timeline": "string",
+        "expected_impact": "string"
+      }
+    ],
+    "action_items": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "executive_narrative": "sample string",
+    "period_summary": {
+      "current_avg_score": 0,
+      "previous_avg_score": 0,
+      "change_percentage": 0,
+      "trend_direction": "sample string"
+    },
+    "facility_rankings": [
+      {
+        "facility_name": "sample string",
+        "score": 0,
+        "rank": 0,
+        "trend": "sample string"
+      }
+    ],
+    "category_analysis": [
+      {
+        "category": "sample string",
+        "avg_score": 0,
+        "strongest_facility": "sample string",
+        "weakest_facility": "sample string"
+      }
+    ],
+    "overdue_analysis": {
+      "total_overdue": 0,
+      "overdue_percentage": 0,
+      "most_affected_facility": "sample string",
+      "risk_assessment": "sample string"
+    },
+    "key_insights": [
+      "sample string"
+    ],
+    "strategic_recommendations": [
+      {
+        "recommendation": "sample string",
+        "target_audience": "sample string",
+        "timeline": "sample string",
+        "expected_impact": "sample string"
+      }
+    ],
+    "action_items": [
+      "sample string"
+    ]
+  }
+}
